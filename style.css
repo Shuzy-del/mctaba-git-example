@@ -1,0 +1,194 @@
+  *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+  }
+  body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6rem;
+    margin: 0;
+    background-color: rgb(4, 4, 62);
+    
+
+    
+  }
+  a{
+    text-decoration: none;
+    color:inherit;
+  }
+  ul{
+    list-style: none;
+  }
+  :root{ 
+    --space-1:6px
+    --space-2:12px
+    --space-3:16px
+    --space-4:24px
+    --space-5:32px
+    --space-6:48px
+    --space-7:64px
+  }
+
+  .navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;  
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: 1000;
+}
+   .Logo-icon{
+    width: 20px;
+    height: 20px;
+    background: blue;
+    border-radius: 10px;
+    display: flex;
+    align-items: enter;
+    justify-content: space-between;
+
+
+   }
+   .nav-links a{
+    
+    margin: 100px 20px;
+    text-decoration: none;
+    color:blue;
+    font-size: 15px;
+   }
+  .nav-links a:hover{
+    color: red;
+  }
+  .nav-btn{
+    background: green;
+    border :cadetblue;
+    padding: 10px 15px;
+    color: blue;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .hero{
+    padding: 80px 48px;
+    display: flex;
+  }
+  .container{
+    max-width: 1200px;
+    margin: auto;
+  }
+  .hero-inner{
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap:48px;
+    align-items: center;
+  }
+  .badge{
+    display: inline-block;
+    background-color: rgb(14, 14, 99);
+    color:white;
+    padding: 6px 14px;
+    border-radius: 20px;
+   font-size: 13px;
+   font-weight: 600;
+  margin-bottom: 20px;
+  }
+  .hero-left h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  }
+  .hero-left span {
+  font-size: 38px;
+  font-weight: 700;
+  color: rgb(63, 44, 8);
+  }
+  .text {
+  margin-top: 16px;
+  color: rgb(44, 33, 33);
+  max-width: 520px;
+}
+.tta-buttons {
+  margin-top: 28px;
+  display: flex;
+  gap: 16px;
+}
+
+.btn-primary {
+  background:rgb(7, 7, 65);
+  color:rgb(128, 104, 104);
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.btn-primary:hover {
+  background: rgb(162, 134, 134);
+}
+
+.btn-secondary {
+  border: 2px solid rgb(141, 128, 105);
+  color: rgb(3, 50, 3);
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.btn-secondary:hover {
+  background: rgb(7, 7, 19);
+  color: rgb(128, 113, 113);
+}
+
+.hero-list {
+  margin-top: 24px;
+}
+.hero-list li {
+  margin-bottom: 8px;
+  color: rgb(181, 218, 181)
+   font-weight 500;
+}
+
+/* ===== Right Side Card ===== */
+.card {
+  background:wheat;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.text-muted {
+  color:white;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+  
+.card-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.card-item span {
+  font-size: 22px;
+}
+.card-item strong {
+  font-size: 15px;
+}
+.card-item p {
+  font-size: 14px;
+  color: rgb(100, 99, 99);
+}
+/* ===== Full Button ===== */
+.full {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+}
+
+
